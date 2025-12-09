@@ -1,0 +1,17 @@
+# IDEA
+.idea/
+*.iml
+.gradle/
+
+# Build/Output
+target/
+out/
+build/
+
+# Logs/Temp
+*.log
+.DS_Store
+
+# Dependencies (如果有Node/Python)
+node_modules/
+venv/
